@@ -169,7 +169,8 @@ a {
   display: flex;
   flex-direction: column;
   margin-left: 10px;
-  gap: 7px;
+  gap: 8px;
+
 }
 
 .sidebar-list>* {
@@ -208,6 +209,13 @@ footer {
   margin-top: auto;
   margin-bottom: 40px;
   margin-left: 10px;
+}
+
+.text-uppercase-spaced {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 13px;
+  margin-bottom: 5px;
 }
 
 /* //////// */

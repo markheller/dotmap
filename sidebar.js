@@ -15,6 +15,7 @@ function generateSidebar() {
         </div>
 
         <div class="sidebar-list sidebar-projects">
+            <span class="text-uppercase-spaced">PROJECTS</span>
             <a href="page_landscape-workshop.html">Landscape Workshop</a>
             <a href="page_auto-simulacrum.html">Auto-Simulacrum</a>
             <a href="page_siting-invisible-values.html">Siting Invisible Values</a>
@@ -25,6 +26,7 @@ function generateSidebar() {
         </div>
 
         <div class="sidebar-list sidebar-other">
+            <span class="text-uppercase-spaced">SERVICES</span>
             <a href="services_data-visualization.html">Data Visualization</a>
             <a href="services_computational-design.html">Computational Design</a>
             <a href="services_exhibitions.html">Exhibitions</a>
